@@ -138,7 +138,7 @@ function page()
         echo '<p role="status">' . esc_html(wp_unslash($_GET['result'])) . '</p>';
     }
     if (!$paid) {
-        echo '<p><strong>Pro adds approvals, batch undo and unlimited audit exports.</strong> Not yet available. One-time · $49 Solo · $129 Studio · $199 Agency</p>';
+        echo '<p><strong>Pro adds approvals, batch undo and unlimited audit exports.</strong> <a href="https://whop.com/agent-guard/agent-guard-for-woocommerce-mcp-pro/" target="_blank" rel="noopener noreferrer">View Pro on Whop</a> · One-time · $49 Solo · $129 Studio · $199 Agency</p>';
     }
     if ($tab === 'settings') {
         form($tab);

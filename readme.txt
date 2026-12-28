@@ -1,7 +1,7 @@
 === Agent Guard for WooCommerce MCP ===
 Requires at least: 6.9
 Requires PHP: 8.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: MIT
 
 Protect WooCommerce writes from marked agents. Requires WooCommerce 11.4+.

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Agent Guard for WooCommerce MCP
  * Description: Screen agent writes before they reach WooCommerce.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires PHP: 8.1
  * Requires at least: 6.9
  * Requires Plugins: woocommerce
